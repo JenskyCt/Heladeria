@@ -1,0 +1,66 @@
+/* --- nosotros --- */
+#acerca-nosotros {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  background-color: #f9f9f9;
+}
+#acerca-nosotros h2 {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #57b3cf;
+  margin-bottom: 2rem;
+}
+#acerca-nosotros p {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.6;
+}
+#acerca-nosotros img {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+#acerca-nosotros img:hover {
+  transform: scale(1.05);
+}
+#acerca-nosotros h4 {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+#acerca-nosotros h4:first-of-type {
+  color: #c10000;
+}
+#acerca-nosotros h4:last-of-type {
+  color: #57b3cf;
+}
+
+@media (max-width: 991px) {
+  #acerca-nosotros .row.align-items-center {
+    flex-direction: column-reverse;
+  }
+  #acerca-nosotros h2 {
+    font-size: 2rem;
+  }
+  #acerca-nosotros p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 575px) {
+  #acerca-nosotros h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  #acerca-nosotros p {
+    font-size: 0.9rem;
+  }
+  #acerca-nosotros h4 {
+    font-size: 1.1rem;
+  }
+}

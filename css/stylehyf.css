@@ -1,0 +1,241 @@
+.imagenlogo {
+  max-height: 100px;
+  width: auto;
+}
+
+.imagenlogo {
+  max-height: 100px;
+  width: auto;
+  border-radius: 50%; 
+  object-fit: cover;  
+  overflow: hidden; 
+  display: block; 
+}
+
+.navbar-nav .nav-link,
+.icon-text {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #1d202e !important;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.1rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #57b3cf !important;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  color: #1d202e;
+  text-decoration: none;
+  gap: 0.5rem;
+  overflow: hidden;
+  width: 40px;
+  transition: width 0.3s ease;
+  border-radius: 9999px;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #57b3cf;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.icon-text {
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-10px);
+  font-size: 0.7rem;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.icon-link:hover {
+  width: 120px;
+}
+
+.icon-link:hover .icon-text {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+.icon-link:hover .icon-circle {
+  transform: translateX(10px);
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  padding-bottom: 5px;
+}
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #57b3cf;
+  transition: width 0.3s ease;
+}
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* --- barra con iconos --- */
+
+#seccion8 {
+  background-color: #f1ead9; 
+  padding-top: 0.1rem;  
+  padding-bottom: 0.1rem; 
+  border-top: 1px solid #444;
+  border-bottom: 1px solid #444;
+  color: #6f4e37;
+}
+#seccion8 .container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: nowrap;
+  gap: 10px;          
+}
+#seccion8 .icon-box {
+  cursor: pointer;
+  text-align: center;
+  max-width: 140px;       
+  flex: 1 1 auto;
+  padding: 0.15rem 0.5rem; 
+  transition: transform 0.3s ease;
+}
+#seccion8 .icon-box:hover {
+  transform: translateY(-6px);
+}
+#seccion8 i {
+  color: #6f4e37;
+  font-size: 2rem;        
+  transition: color 0.3s ease;
+  line-height: 1;       
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+#seccion8 .icon-box:hover i {
+  color: #a67c52;
+}
+#seccion8 p {
+  margin-top: 4px;        
+  margin-bottom: 0;     
+  font-weight: bold;
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-size: 0.9rem;    
+  color: inherit;
+  user-select: none;
+  line-height: 1.1;   
+}
+
+@media (max-width: 575.98px) {
+  #seccion8 .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  #seccion8 .icon-box {
+    max-width: 45%;
+    flex: 1 1 45%;
+    margin: 0.3rem 0;
+    padding: 0.15rem 0.5rem;
+  }
+}
+
+
+.footer {
+  background-image: url('images/negro.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: #ddd;
+  padding-top: 3rem;
+  padding-bottom: 0.1rem;
+  font-family: 'Comic Sans', cursive, sans-serif;
+}
+.footer .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+.footer .container {
+  position: relative;
+  z-index: 1;
+}
+
+.footer .imagenlogo {
+  max-height: 100px;
+  width: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  overflow: hidden;
+  display: block;
+  margin: 0 auto;
+}
+
+.footer h5 {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+.footer p, 
+.footer li a {
+  font-size: 0.9rem;
+  color: #ddd;
+  text-decoration: none;
+}
+.footer li a:hover {
+  color: #57b3cf;
+}
+.footer .row.text-center > div {
+  margin-bottom: 1.5rem;
+}
+.footer .d-flex.align-items-center {
+  margin: 2rem 0;
+  position: relative;
+}
+.footer hr.border-light {
+  border-color: #ddd !important;
+}
+.footer a.text-light {
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+.footer a.text-light:hover {
+  color: #57b3cf;
+}
+.footer .row > div.text-start {
+  font-size: 0.9rem;
+}
+.footer .row > div.text-end {
+  font-size: 0.9rem;
+}
+.footer span[style] {
+  font-size: 1.2rem;
+}

@@ -1,0 +1,93 @@
+.productos-title {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #57b3cf;
+  margin-bottom: 0.3rem;
+}
+
+.productos-subtitle {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 1.25rem;
+  margin-top: 0;
+  color: #c10000;
+}
+
+.section-title {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #57b3cf;
+  margin-bottom: 1rem;
+}
+
+.product-card {
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  border-radius: 8px;
+}
+
+.product-card img {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-card:hover img {
+  opacity: 0.5;
+  transform: scale(1.05);
+}
+
+.overlay-text {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  opacity: 0;
+  color: #fff;
+  background-color: rgba(0,0,0,0.5);
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.product-card:hover .overlay-text {
+  opacity: 1;
+}
+
+@media (max-width: 767.98px) {
+  #heladeria .d-md-block,
+  #cafeteria .d-md-block {
+    display: none !important;
+  }
+  #heladeriaMobile,
+  #cafeteriaMobile {
+    display: block !important;
+  }
+}
+
+.btn-primary.btn-lg {
+  background: linear-gradient(45deg, #57b3cf, #1e90ff);
+  border: none;
+  color: white;
+  font-weight: 700;
+  font-size: 1.25rem;
+  padding: 14px 48px;
+  border-radius: 30px;
+  box-shadow: 0 6px 15px rgba(87, 179, 207, 0.7);
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+.btn-primary.btn-lg:hover,
+.btn-primary.btn-lg:focus {
+  background: linear-gradient(45deg, #1e90ff, #57b3cf);
+  box-shadow: 0 8px 25px rgba(30, 144, 255, 0.9);
+  outline: none;
+}
+
+

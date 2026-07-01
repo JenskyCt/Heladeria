@@ -1,0 +1,59 @@
+body {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+#info-contacto h2,
+#info-contacto h3 {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+#info-contacto p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#fotografia-tienda {
+  text-align: center;
+  padding: 3rem 0;
+}
+#fotografia-tienda img {
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  height: auto;
+}
+
+#contacto-whatsapp {
+  padding: 2rem 0 3rem;
+}
+.whatsapp-button {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: white;
+  background-color: #25D366;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(37,211,102,0.6);
+  display: inline-block;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  user-select: none;
+}
+.whatsapp-button:hover,
+.whatsapp-button:focus {
+  background-color: #1ebe57;
+  box-shadow: 0 6px 18px rgba(30,189,87,0.8);
+  outline: none;
+  text-decoration: none;
+}

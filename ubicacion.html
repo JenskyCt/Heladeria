@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heladería | Ubicación</title>
+  <link rel="icon" href="images/icono.jpg" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  <!-- Hojas de Estilos -->
+  <!-- Estilos Header y Footer -->
+  <link rel="stylesheet" href="css/stylehyf.css" />
+  <!-- Estilos de la Página -->
+  <link rel="stylesheet" href="css/stylepr.css" />
+</head>
+<body>
+
+    <header>
+                <!-- Navegación -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white d-none d-lg-block">
+            <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.jpg" alt="Logo de Heladería" class="imagenlogo">
+            </a>
+
+            <!-- Menú  -->
+            <ul class="navbar-nav mx-auto d-flex flex-row">
+                <li class="nav-item px-3">
+                <a class="nav-link" href="productos.html">Nuestros Productos</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="nav-link" href="nosotros.html">Nuestra Marca</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="nav-link" href="noticias.html">Novedades</a>
+                </li>
+                <li class="nav-item px-3">
+                <a class="nav-link" href="trabajacon.html">Trabaja con Nosotros</a>
+                </li>
+            </ul>
+
+            <!-- Iconos izq-->
+            <div class="d-flex align-items-center">
+                <a href="contacto.html" class="icon-link" title="Contacto">
+                    <div class="icon-circle">
+                        <i class="bi bi-telephone-fill fs-5"></i>
+                    </div>
+                    <span class="icon-text">Contacto</span>
+                </a>
+                    <a href="ubicacion.html" class="icon-link" title="Ubicación">
+                    <div class="icon-circle">
+                        <i class="bi bi-geo-alt-fill fs-5"></i>
+                    </div>
+                    <span class="icon-text">Ubicación</span>
+                </a>
+            </div>
+            </div>
+        </nav>
+
+        <!-- Pantallas Pequeñas -->
+        <nav class="navbar navbar-light bg-light d-lg-none">
+            <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.jpg" alt="Logo de heladería" class="imagenlogo">
+            </a>
+
+            <!-- Botón Desplegable -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMobile" aria-controls="navbarMobile" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            </div>
+
+            <!-- Menú-->
+            <div class="collapse" id="navbarMobile">
+            <ul class="navbar-nav px-3 pb-3">
+                <li class="nav-item">
+                <a class="nav-link" href="productos.html">Nuestros Productos</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="nosotros.html">Nuestra Marca</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="noticias.html">Novedades</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="trabajacon.html">Trabaja con Nosotros</a>
+                </li>
+                <li>
+                <hr />
+                </li>
+                <li class="nav-item">
+                <a href="contacto.html" class="nav-link d-flex align-items-center">
+                    <i class="bi bi-telephone-fill me-2"></i></a>
+                </li>
+                <li class="nav-item">
+                <a href="ubicacion.html" class="nav-link d-flex align-items-center">
+                    <i class="bi bi-geo-alt-fill me-2"></i></a>
+                </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+
+<main>
+
+<!-- mapa -->
+
+<section id="ubicacion" class="d-flex flex-column align-items-center justify-content-center py-5">
+  <img src="images/ubicacion.png" alt="Ubicación Heladería" class="img-fluid rounded mb-4" style="max-width: 600px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);" />
+  <a href="https://www.google.com/maps/place/Av.+Principal+123,+Quito,+Ecuador" 
+     target="_blank" 
+     rel="noopener" 
+     class="btn-maps">
+    Ver en Google Maps
+  </a>
+</section>
+
+    <!-- barra con iconos -->
+<section id="seccion8" class="py-4 border-top border-bottom" style="background-color: #f1ead9;">
+  <div class="container d-flex justify-content-around text-center flex-wrap" style="max-width: 1200px;">
+    <div class="icon-box p-3">
+      <i class="bi bi-truck fs-1"></i>
+      <p>Entrega a domicilio</p>
+    </div>
+    <div class="icon-box p-3">
+      <i class="bi bi-emoji-smile fs-1"></i>
+      <p>Sabor Natural</p>
+    </div>
+    <div class="icon-box p-3">
+      <i class="bi bi-award fs-1"></i>
+      <p>Programa de Afiliación</p>
+    </div>
+    <div class="icon-box p-3">
+      <i class="bi bi-shop-window fs-1"></i>
+      <p>Franquicia</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+ 
+<footer class="footer bg-dark text-light py-5 position-relative" style="background-image: url('images/negro.png'); background-size: cover; background-position: center;">
+  <div class="overlay" 
+       style="position: absolute; top:0; left:0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.6);"></div>
+  <div class="container position-relative" style="z-index: 1;">
+    <div class="text-center mb-4">
+      <img src="images/logo.jpg" alt="Logo de heladería" style="max-width: 150px;" class="imagenlogo">
+    </div>
+    
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <h5>Contacto</h5>
+        <p>Dirección: Av. Patria 123, Quito, Ecuador</p>
+        <p>Teléfono: +593 978 646 778</p>
+        <p>Email: contacto@heladeriajct.com</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5>VISITANOS</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Inicio</a></li>
+          <li><a href="productos.html" class="text-light text-decoration-none">Productos</a></li>
+          <li><a href="nosotros.html" class="text-light text-decoration-none">Nosotros</a></li>
+          <li><a href="contacto.html" class="text-light text-decoration-none">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5>Información</h5>
+        <p>Horario: Lun-Dom 11H00 - 20H00</p>
+        <p>Atención personalizada</p>
+        <p>Calidad garantizada</p>
+      </div>
+    </div>
+    <div class="d-flex align-items-center justify-content-center my-4 position-relative">
+      <hr class="flex-grow-1 border-light m-0" />
+      <div class="px-3" style="position: absolute; left: 50%; transform: translateX(-50%); background-color: #1d1d1d;">
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light fs-4"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-6 text-start">
+        &copy; 2026 Heladería. Todos los derechos reservados.
+      </div>
+      <div class="col-md-6 text-end">
+        Hecho con <span style="color:#b61855;">&#10084;</span> por JenskyCT
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Bootstrap JS (Bundle incluye Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script-->
+  <script src="js/scriptpr.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+/* ---vacantes --- */
+
+#vacantes {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+#vacantes h2 {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  color: #57b3cf;
+  margin-bottom: 2rem;
+}
+
+.vacante {
+  background-color: #f8f9fa;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 1.5rem;
+}
+
+.vacante h3 {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #c10000;
+}
+
+.vacante p {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-size: 1rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* --- formulario --- */
+
+#formulario {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+#formulario h2 {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  color: #c10000;
+  margin-bottom: 2rem;
+}
+
+#formulario form {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#formulario label {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 600;
+  color: #444;
+}
+
+#formulario input[type="text"],
+#formulario input[type="tel"],
+#formulario input[type="email"],
+#formulario input[type="file"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 1.2rem;
+  transition: border-color 0.3s ease;
+}
+
+#formulario input[type="text"]:focus,
+#formulario input[type="tel"]:focus,
+#formulario input[type="email"]:focus,
+#formulario input[type="file"]:focus {
+  border-color: #57b3cf;
+  outline: none;
+}
+
+#formulario button[type="submit"] {
+  font-family: 'Comic Sans', cursive, sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  background-color: #57b3cf;
+  color: white;
+  border: none;
+  padding: 12px 36px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(87, 179, 207, 0.5);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  display: block;
+  margin: 0 auto;
+}
+
+#formulario button[type="submit"]:hover,
+#formulario button[type="submit"]:focus {
+  background-color: #4696b8;
+  box-shadow: 0 6px 18px rgba(70, 150, 184, 0.7);
+  outline: none;
+}
+
+@media (max-width: 767.98px) {
+  .vacante {
+    padding: 1rem 1.5rem;
+  }
+
+  #formulario form {
+    padding: 0 15px;
+  }
+
+  #formulario input[type="text"],
+  #formulario input[type="tel"],
+  #formulario input[type="email"],
+  #formulario input[type="file"] {
+    font-size: 0.9rem;
+  }
+
+  #formulario button[type="submit"] {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+}
